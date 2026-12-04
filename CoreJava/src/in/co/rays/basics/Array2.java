@@ -9,7 +9,7 @@ public class Array2 {
 		for (int a: arr) {
 			
 			
-			sum +=a;
+			sum = sum + a;
 		}
 		System.out.println("Sum of Given Array is =" + sum);
 		

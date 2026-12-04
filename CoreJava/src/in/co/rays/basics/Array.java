@@ -13,7 +13,8 @@ public class Array {
 		System.out.println(arr.length);
 		
 		
-		for (int a : arr) {
+		for (
+				int a : arr) {
 			System.out.println(a);
 		}
 
