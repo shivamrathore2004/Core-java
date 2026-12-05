@@ -11,10 +11,8 @@ public class Array {
 		arr[3] = 2;
 
 		System.out.println(arr.length);
-		
-		
-		for (
-				int a : arr) {
+
+		for (int a : arr) {
 			System.out.println(a);
 		}
 
