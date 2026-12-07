@@ -12,7 +12,7 @@ public class TestSimpleDateFormat {
 
 		String result = sdf.format(d);
 		System.out.println(result);
-
+        
 	}
 
 }
