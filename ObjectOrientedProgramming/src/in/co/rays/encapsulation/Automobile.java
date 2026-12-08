@@ -24,13 +24,35 @@ public class Automobile {
 		return speed;
 	}
 
-	
 	public void setMake(String make) {
 		this.make = make;
 	}
-	
+
 	public String getMake() {
 		return make;
 	}
+
+	public void breake() {
+
+		if (speed == 0) {
+			System.out.println("Your car is Already Stopped");
+		} else if (speed <= 10) {
+			speed = 0;
+
+		}
+		else {
+			speed = speed - 10;
+		}
+
+		System.out.println("Current Speed is = " + speed);
+	}
 	
+	public void acceleration() {
+		
+		speed = speed + 10;
+		System.out.println("After Acceleration " + speed);
+		
+	}
+	
+
 }
