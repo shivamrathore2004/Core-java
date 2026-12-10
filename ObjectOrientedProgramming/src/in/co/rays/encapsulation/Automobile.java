@@ -5,6 +5,11 @@ public class Automobile {
 	private String color;
 	private int speed;
 	private String make;
+	private final int gears = 6;
+
+	public int gears() {
+		return gears;
+	}
 
 	public void setColor(String color) {
 		this.color = color;
@@ -39,20 +44,18 @@ public class Automobile {
 		} else if (speed <= 10) {
 			speed = 0;
 
-		}
-		else {
+		} else {
 			speed = speed - 10;
 		}
 
 		System.out.println("Current Speed is = " + speed);
 	}
-	
+
 	public void acceleration() {
-		
+
 		speed = speed + 10;
 		System.out.println("After Acceleration " + speed);
-		
+
 	}
-	
 
 }

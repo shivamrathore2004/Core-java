@@ -4,6 +4,7 @@ import java.text.ParseException;
 import java.text.SimpleDateFormat;
 
 public class TestPerson {
+
 	public static void main(String[] args) throws ParseException {
 
 		Businessman bs = new Businessman();
@@ -33,15 +34,15 @@ public class TestPerson {
 		System.out.println("Doctor RegistrationNo:" + dr.getRegistrationNo());
 
 		System.out.println("-------------------------");
-		
+
 		Student s = new Student();
-		
+
 		s.setName("Shyam");
 		s.setAddress("Indore");
 		s.SetDateOfBirth(sdf.parse("2010-11-25"));
 		s.setRollNo("SH54");
 		s.setMarks(77);
-		
+
 		System.out.println("Student Name:" + s.getName());
 		System.out.println("Student Address:" + s.getAddress());
 		System.out.println("Student Dob:" + sdf.format(s.getDateOfBirth()));

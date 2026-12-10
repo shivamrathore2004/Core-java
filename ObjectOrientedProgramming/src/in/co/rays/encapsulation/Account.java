@@ -39,10 +39,25 @@ public class Account {
 		balance = balance + amount;
 		System.out.println("your current balance is :" + balance);
 	}
-	
-	public void withdrwal (double amount) {
-		balance = balance - amount;
-		System.out.println("After withdrwal balance is :" + balance);
+
+	public void withdrwal(double amount) {
+		if (balance < amount) {
+			System.out.println("Insufficient fund");
+		} else {
+			balance = balance - amount;
+			System.out.println("After withdrwal balance is:" + balance);
+		}
 	}
 
+	public void transferfund(Account receiver, double amount) {
+
+		if (balance >= amount) {
+			balance = balance - amount;
+			receiver.setBalance(receiver.getBalance() + amount);
+			System.out.println("Transfer Succsesfull");
+		} else {
+			System.out.println("Insufficient Balance");
+		}
+
+	}
 }

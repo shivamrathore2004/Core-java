@@ -7,6 +7,7 @@ public class Person {
 	private String name;
 	private Date dob;
 	private String address;
+	
 
 	public void setName(String name) {
 
@@ -17,27 +18,22 @@ public class Person {
 		return name;
 
 	}
-	
-	public void  setDob(Date dob) {
+
+	public void setDob(Date dob) {
 		this.dob = dob;
 	}
-	
+
 	public Date getDob() {
 		return dob;
 	}
-	
-	public void  setAddress( String address) {
+
+	public void setAddress(String address) {
 		this.address = address;
 	}
-	
+
 	public String getAddress() {
 		return address;
-		
-		
-		
-		
+
 	}
-	
-	
 
 }
