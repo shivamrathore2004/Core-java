@@ -1,0 +1,19 @@
+package in.co.rays.polymorphism;
+
+public class TestBank {
+	public static void main(String[] args) {
+
+		Bank[] b = new Bank[3];
+		b[0] = new AxisBank();
+		b[1] = new ICICIBank();
+		b[2] = new SBIBank();
+
+		for (int i = 0; i < b.length; i++) {
+			System.out.println(b[i].getBank());
+			System.out.println(b[i].interesRate());
+			System.out.println("-----------------");
+		}
+
+	}
+
+}
