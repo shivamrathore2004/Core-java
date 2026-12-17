@@ -7,8 +7,8 @@ public class TestShape {
 		Circle c = (Circle) s;
 		c.setRadius(5);
 
-		c.area();
-
+		c.area();        
+		
 	}
 
 }
