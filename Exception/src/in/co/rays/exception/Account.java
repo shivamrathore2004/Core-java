@@ -39,12 +39,18 @@ public class Account {
 	}
 
 	public void withdrwal(double amount) {
-		if (balance < amount) {
-			System.out.println("Insufficient fund");
-		} else {
-			balance = balance - amount;
-			System.out.println("After withdrwal balance is:" + balance);
+
+		try {
+			if (balance < amount) {
+				throw new InsufficientException();
+			} else {
+				balance = balance - amount;
+				System.out.println("After withdrwal balance is:" + balance);
+			}
+		} catch (Exception e) {
+			System.out.println(e.getMessage());
 		}
+
 	}
 
 }
