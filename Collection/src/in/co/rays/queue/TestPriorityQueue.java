@@ -13,11 +13,10 @@ public class TestPriorityQueue {
 		q.add(90);
 		q.add(7);
 		q.add(80);
-		
-		
-	//	System.out.println(q);
-	   // System.out.println(q.peek());
-	    System.out.println(q.poll());
+
+		// System.out.println(q);
+		// System.out.println(q.peek());
+		System.out.println(q.poll());
 
 	}
 
