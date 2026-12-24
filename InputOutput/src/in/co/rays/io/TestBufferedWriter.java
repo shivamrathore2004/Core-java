@@ -22,6 +22,7 @@ public class TestBufferedWriter {
 		System.out.println("file write successfully");
 
 		file.close();
+		
 
 	}
 
